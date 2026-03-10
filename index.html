@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Biblioggetti Cagnola</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<header class="main-header">
+
+<nav class="navbar">
+
+<div class="logo">
+Biblioggetti
+</div>
+
+<ul class="nav-links">
+<li><a href="#">Home</a></li>
+<li><a href="#">Chi siamo</a></li>
+<li><a href="#">Progetti</a></li>
+<li><a href="#">Contatti</a></li>
+</ul>
+
+</nav>
+
+
+</header>
+
+<section class="hero">
+  <h2>Biblioggetti Cagnola</h2>
+  <p>Non la prima ma sicuramente la piu feeeca.</p>
+  <button>Scopri di più</button>
+</section>
+
+<section class="come-funziona">
+  <h2>Come funziona</h2>
+</section>
+
+
+
+<section class="features">
+
+  <div class="feature">
+    <i class="fa-solid fa-users"></i>
+    <h3>Condividi</h3>
+    <p>porta le tue cose che non usi piu bla bla</p>
+  </div>
+
+  <div class="feature">
+    <i class="fa-solid fa-leaf"></i>
+    <h3>Associati</h3>
+    <p>venta socio cosi da far parte della grande familia</p>
+  </div>
+
+  <div class="feature">
+    <i class="fa-solid fa-hand-holding-heart"></i>
+    <h3>Porta un oggetto</h3>
+    <p>Quella macchina spara bolle, non la usi piu?</p>
+  </div>
+
+</section>
+
+<section class="news">
+  <h2>Ultime novità</h2>
+
+  <article>
+    <h3>Corso di lancio di coriandoli</h3>
+    <p>Tutti i sabato pomeriggio a partire dalle 15 con Franqo</p>
+  </article>
+
+  <article>
+    <h3>Degustazione naftalina</h3>
+    <p>Eta beta ci illustra la sua passione</p>
+  </article>
+
+</section>
+
+<footer>
+  <p>Il Mio Emporio</p>
+  <p>Via esempio 10 - Italia</p>
+  <p>Email: info@miosito.it</p>
+</footer>
+<script>
+
+const features = document.querySelectorAll(".feature");
+
+function showFeatures(){
+
+features.forEach(feature => {
+
+const top = feature.getBoundingClientRect().top;
+const trigger = window.innerHeight - 100;
+
+if(top < trigger){
+feature.classList.add("visible");
+}
+
+});
+
+}
+
+window.addEventListener("scroll",showFeatures);
+
+</script>
+</body>
+</html>
